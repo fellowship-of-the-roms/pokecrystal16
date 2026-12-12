@@ -547,7 +547,7 @@ RepairVanillaAwakening:
 	farcall CheckVanillaMode
 	ld a, [wScriptVar]
 	and a
-	ret z
+	jr z, .CheckAwakening
 	ld de, EVENT_VANILLA_MODE
 	ld b, SET_FLAG
 	call EventFlagAction
@@ -559,6 +559,20 @@ RepairVanillaAwakening:
 	call EventFlagAction
 	ld hl, wStatusFlags2
 	res STATUSFLAGS2_UNOWNKING_TRIGGER_F, [hl]
+	ret
+
+.CheckAwakening:
+; Outside Vanilla Mode the King is awake only after he leaves the Ruins.
+; Clear a stray awake flag so the NPCs do not vanish.
+	ld de, EVENT_UNOWNKING_HIDDEN
+	ld b, CHECK_FLAG
+	call EventFlagAction
+	ld a, c
+	and a
+	ret nz
+	ld de, EVENT_UNOWNKING_AWAKENING
+	ld b, RESET_FLAG
+	call EventFlagAction
 	ret
 
 TryLoadSaveFile:
