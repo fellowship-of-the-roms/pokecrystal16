@@ -1069,113 +1069,113 @@ JohtoGrassWildMons:
 	def_grass_wildmons SILVER_CAVE_ROOM_1
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 43, GRAVELER
-	db 44, URSARING
-	db 42, ONIX
-	db 45, MAGMAR
-	db 45, MISDREAVUS
-	db 43, LARVITAR
-	db 45, LARVITAR
+	db 58, GRAVELER
+	db 59, URSARING
+	db 58, CHANSEY
+	db 60, MAGMAR
+	db 60, MISDREAVUS
+	db 58, LARVITAR
+	db 61, LARVITAR
 	; day
-	db 43, GRAVELER
-	db 44, URSARING
-	db 42, ONIX
-	db 45, MAGMAR
-	db 45, MISDREAVUS
-	db 43, LARVITAR
-	db 45, LARVITAR
+	db 58, GRAVELER
+	db 59, URSARING
+	db 58, CHANSEY
+	db 60, MAGMAR
+	db 60, MISDREAVUS
+	db 58, LARVITAR
+	db 61, LARVITAR
 	; nite
-	db 43, GRAVELER
-	db 44, MISDREAVUS
-	db 42, ONIX
-	db 42, GOLBAT
-	db 45, GOLDUCK
-	db 46, GOLBAT
-	db 46, GOLBAT
+	db 58, GRAVELER
+	db 59, MISDREAVUS
+	db 58, CHANSEY
+	db 58, GOLBAT
+	db 60, GOLDUCK
+	db 60, CHANSEY
+	db 61, GOLBAT
 	end_grass_wildmons
 
 	def_grass_wildmons SILVER_CAVE_ROOM_2
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 48, GOLBAT
-	db 48, MACHOKE
-	db 47, URSARING
-	db 46, PARASECT
-	db 48, MISDREAVUS
-	db 45, LARVITAR
-	db 45, PUPITAR
+	db 62, GOLBAT
+	db 62, MACHOKE
+	db 61, URSARING
+	db 60, PARASECT
+	db 62, MISDREAVUS
+	db 59, LARVITAR
+	db 59, PUPITAR
 	; day
-	db 48, GOLBAT
-	db 48, MACHOKE
-	db 47, URSARING
-	db 46, PARASECT
-	db 48, MISDREAVUS
-	db 45, LARVITAR
-	db 45, PUPITAR
+	db 62, GOLBAT
+	db 62, MACHOKE
+	db 61, URSARING
+	db 60, PARASECT
+	db 62, MISDREAVUS
+	db 59, LARVITAR
+	db 59, PUPITAR
 	; nite
-	db 48, GOLBAT
-	db 48, GOLDUCK
-	db 46, MISDREAVUS
-	db 46, PARASECT
-	db 48, PARASECT
-	db 45, MISDREAVUS
-	db 45, MISDREAVUS
+	db 62, GOLBAT
+	db 62, GOLDUCK
+	db 60, MISDREAVUS
+	db 60, PARASECT
+	db 62, PARASECT
+	db 59, MISDREAVUS
+	db 59, MISDREAVUS
 	end_grass_wildmons
 
 	def_grass_wildmons SILVER_CAVE_ROOM_3
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 51, GOLBAT
-	db 48, ONIX
-	db 48, GRAVELER
-	db 50, URSARING
-	db 48, LARVITAR
-	db 50, PUPITAR
-	db 53, PUPITAR
+	db 64, GOLBAT
+	db 63, CHANSEY
+	db 63, GRAVELER
+	db 64, URSARING
+	db 63, LARVITAR
+	db 64, PUPITAR
+	db 66, PUPITAR
 	; day
-	db 51, GOLBAT
-	db 48, ONIX
-	db 48, GRAVELER
-	db 50, URSARING
-	db 48, LARVITAR
-	db 50, PUPITAR
-	db 53, PUPITAR
+	db 64, GOLBAT
+	db 63, CHANSEY
+	db 63, GRAVELER
+	db 64, URSARING
+	db 63, LARVITAR
+	db 64, PUPITAR
+	db 66, PUPITAR
 	; nite
-	db 51, GOLBAT
-	db 48, ONIX
-	db 48, GRAVELER
-	db 49, GOLBAT
-	db 45, GOLDUCK
-	db 53, MISDREAVUS
-	db 53, MISDREAVUS
+	db 64, GOLBAT
+	db 63, CHANSEY
+	db 63, GRAVELER
+	db 63, GOLBAT
+	db 61, GOLDUCK
+	db 66, MISDREAVUS
+	db 66, MISDREAVUS
 	end_grass_wildmons
 
 	def_grass_wildmons SILVER_CAVE_ITEM_ROOMS
 	db 6 percent, 6 percent, 6 percent ; encounter rates: morn/day/nite
 	; morn
-	db 48, GOLBAT
-	db 46, LARVITAR
-	db 50, MISDREAVUS
-	db 46, PARASECT
-	db 48, PARASECT
-	db 50, PUPITAR
-	db 52, PUPITAR
+	db 63, GOLBAT
+	db 61, LARVITAR
+	db 64, MISDREAVUS
+	db 61, PARASECT
+	db 63, PARASECT
+	db 64, PUPITAR
+	db 65, PUPITAR
 	; day
-	db 48, GOLBAT
-	db 46, GOLBAT
-	db 50, MISDREAVUS
-	db 46, PARASECT
-	db 48, PARASECT
-	db 50, PUPITAR
-	db 52, PUPITAR
+	db 63, GOLBAT
+	db 61, GOLBAT
+	db 64, MISDREAVUS
+	db 61, PARASECT
+	db 63, PARASECT
+	db 64, PUPITAR
+	db 65, PUPITAR
 	; nite
-	db 45, MISDREAVUS
-	db 48, GOLBAT
-	db 50, GOLBAT
-	db 46, PARASECT
-	db 48, PARASECT
-	db 50, MISDREAVUS
-	db 52, MISDREAVUS
+	db 61, MISDREAVUS
+	db 63, GOLBAT
+	db 64, GOLBAT
+	db 61, PARASECT
+	db 63, PARASECT
+	db 64, MISDREAVUS
+	db 65, MISDREAVUS
 	end_grass_wildmons
 
 	def_grass_wildmons DARK_CAVE_VIOLET_ENTRANCE
@@ -1685,29 +1685,29 @@ JohtoGrassWildMons:
 	def_grass_wildmons SILVER_CAVE_OUTSIDE
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 41, TANGELA
-	db 42, PONYTA
-	db 42, ARBOK
-	db 44, RAPIDASH
-	db 41, DODUO
-	db 43, DODRIO
-	db 43, GIRAFARIG
+	db 57, TANGELA
+	db 58, PONYTA
+	db 58, ARBOK
+	db 60, RAPIDASH
+	db 57, DODUO
+	db 59, DODRIO
+	db 59, GIRAFARIG
 	; day
-	db 41, TANGELA
-	db 42, PONYTA
-	db 42, ARBOK
-	db 44, RAPIDASH
-	db 41, DODUO
-	db 43, DODRIO
-	db 43, GIRAFARIG
+	db 57, TANGELA
+	db 58, PONYTA
+	db 58, ARBOK
+	db 60, RAPIDASH
+	db 57, DODUO
+	db 59, DODRIO
+	db 59, GIRAFARIG
 	; nite
-	db 41, TANGELA
-	db 42, POLIWHIRL
-	db 42, GOLBAT
-	db 44, POLIWHIRL
-	db 40, GOLBAT
-	db 44, GOLBAT
-	db 44, GOLBAT
+	db 57, TANGELA
+	db 58, POLIWHIRL
+	db 58, GOLBAT
+	db 60, POLIWHIRL
+	db 56, GOLBAT
+	db 60, GOLBAT
+	db 60, GOLBAT
 	end_grass_wildmons
 
 	db -1 ; end

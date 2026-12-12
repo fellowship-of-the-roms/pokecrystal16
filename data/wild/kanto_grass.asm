@@ -817,29 +817,29 @@ KantoGrassWildMons:
 	def_grass_wildmons ROUTE_28
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
-	db 39, TANGELA
-	db 40, PONYTA
-	db 40, RAPIDASH
-	db 42, ARBOK
-	db 41, DODUO
-	db 43, DODRIO
-	db 43, DODRIO
+	db 56, TANGELA
+	db 57, PONYTA
+	db 57, RAPIDASH
+	db 59, ARBOK
+	db 58, DODRIO
+	db 60, CHANSEY
+	db 60, CHANSEY
 	; day
-	db 39, TANGELA
-	db 40, PONYTA
-	db 40, RAPIDASH
-	db 42, ARBOK
-	db 41, DODUO
-	db 43, DODRIO
-	db 43, DODRIO
+	db 56, TANGELA
+	db 57, PONYTA
+	db 57, RAPIDASH
+	db 59, ARBOK
+	db 58, DODRIO
+	db 60, CHANSEY
+	db 60, CHANSEY
 	; nite
-	db 39, TANGELA
-	db 40, POLIWHIRL
-	db 40, GOLBAT
-	db 40, POLIWHIRL
-	db 42, GOLBAT
-	db 42, GOLBAT
-	db 42, GOLBAT
+	db 56, TANGELA
+	db 57, POLIWHIRL
+	db 57, GOLBAT
+	db 57, POLIWHIRL
+	db 59, GOLBAT
+	db 60, GOLBAT
+	db 60, CHANSEY
 	end_grass_wildmons
 
 	db -1 ; end
