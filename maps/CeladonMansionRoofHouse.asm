@@ -277,7 +277,7 @@ CeladonMansionRoofHousePCText:
 	cont "and his partner."
 
 	para "<PLAYER> closed the"
-	line "tab as to not"
+	line "tab so as not to"
 	cont "invade OXYGEN's"
 	cont "privacy."
 	done

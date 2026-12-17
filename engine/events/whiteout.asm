@@ -66,7 +66,7 @@ HideSpritesScript:
 LoadTrainerPicScript:
 	xor a
 	ld [wCurPartySpecies], a
-	ld a, POKEMON_PROF
+	ld a, SHADOW_FIGURE
 	ld [wTrainerClass], a
 	ld de, vTiles2
 	callfar GetTrainerPic

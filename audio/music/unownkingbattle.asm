@@ -6,11 +6,11 @@ Music_UnownKingBattle:
 
 Music_UnownKingBattle_Ch1:
 	volume 7, 7
-	duty_cycle 3
 	vibrato 18, 1, 5
 	note_type 12, 11, 7
 	octave 4
 	tempo 111
+	duty_cycle 1
 	note A_, 1
 	note G#, 1
 	note G_, 4
@@ -29,8 +29,8 @@ Music_UnownKingBattle_Ch1:
 	note C#, 4
 	octave 2
 	note A#, 2
-	volume_envelope 12, 2
 	tempo 121
+	volume_envelope 7, 2
 	note E_, 4
 	note E_, 8
 	note E_, 8
@@ -42,6 +42,7 @@ Music_UnownKingBattle_Ch1:
 	note A_, 2
 	rest 2
 	octave 2
+	volume_envelope 7, 2
 	note E_, 8
 	note E_, 8
 	note E_, 8
@@ -68,6 +69,7 @@ Music_UnownKingBattle_Ch1:
 	vibrato 18, 9, 5
 	volume_envelope 12, 8
 	tempo 121
+	duty_cycle 1
 	note G_, 6
 	note G_, 5
 	pitch_slide 1, 4, D_
@@ -477,7 +479,7 @@ Music_UnownKingBattle_Ch2:
 	vibrato 20, 3, 4
 	note_type 12, 12, 3
 	octave 5
-	duty_cycle 0
+	duty_cycle 3
 	note E_, 1
 	note E_, 2
 	octave 4
@@ -519,6 +521,7 @@ Music_UnownKingBattle_Ch2:
 	note A_, 1
 	octave 2
 	volume_envelope 11, 2
+	duty_cycle 2
 	note G_, 2
 	note G_, 2
 	note D_, 2
@@ -611,7 +614,7 @@ Music_UnownKingBattle_Ch2:
 .mainloop:
 	octave 2
 	volume_envelope 11, 4
-	duty_cycle 0
+	duty_cycle 2
 	note G_, 2
 	note G_, 2
 	note D_, 2
@@ -1034,7 +1037,7 @@ Music_UnownKingBattle_Ch2:
 	rest 2
 	note F#, 1
 	rest 1
-	volume_envelope 12, 3
+	volume_envelope 6, 3
 	note E_, 1
 	note E_, 2
 	octave 3
@@ -1061,6 +1064,7 @@ Music_UnownKingBattle_Ch3:
 	note_type 12, 1, 8
 	rest 16
 	rest 4
+	volume_envelope 1, 1
 	octave 2
 	note A_, 4
 	note D_, 2
@@ -1148,8 +1152,8 @@ Music_UnownKingBattle_Ch3:
 	note F#, 1
 	rest 1
 .mainloop:
+	volume_envelope 1, 1
 	octave 2
-	volume_envelope 1, 8
 	note G_, 6
 	octave 3
 	note G_, 2

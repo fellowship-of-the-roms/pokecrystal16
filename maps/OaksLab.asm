@@ -138,37 +138,21 @@ UnownKingEncounterScript:
 	end
 
 .SlowpokeTailEnding:
+	special FadeOutMusic
 	opentext
 	cry UNOWNKING
-	writetext UnkiSecretTalk
+	writetext UnkiSecretAltTalk
 	waitbutton
 	closetext
-	callasm .VanillaModeCredits
+	pause 15
+	clearflag ENGINE_UNOWNKING_TRIGGER
+	setevent EVENT_FOUGHT_UNKI
+	setevent EVENT_UNKI_RITUAL
+	special FadeOutToWhite
+	playsound SFX_WARP_FROM
+	waitsfx
+	warp SANCTUARY, 13, 48
 	end
-
-.VanillaModeCredits:
-	farcall RedCredits
-	for x, NUM_SRAM_BANKS
-	ld a, x
-	call .VanillaModeClearBank
-endr
-	ld a, BANK(sVanillaModeFlag)
-	call OpenSRAM
-	ld a, VANILLA_MODE_MAGIC_1
-	ld [sVanillaModeFlag], a
-	ld a, VANILLA_MODE_MAGIC_2
-	ld [sVanillaModeFlag + 1], a
-	call CloseSRAM
-	jp Reset
-
-.VanillaModeClearBank:
-	call OpenSRAM
-	ld hl, STARTOF(SRAM)
-	ld bc, SIZEOF(SRAM)
-	xor a
-	call ByteFill
-	call CloseSRAM
-	ret
 
 .DeleteSaveSecret:
 	for x, NUM_SRAM_BANKS
@@ -265,7 +249,7 @@ OakOpenMtSilverText:
 
 	para "One was headed to"
 	line "the Power Plant"
-	cont "in ROUTE 10;"
+	cont "on ROUTE 10;"
 
 	para "Another resides"
 	line "inside Blaine's"
@@ -276,9 +260,8 @@ OakOpenMtSilverText:
 	cont "towards"
 	cont "MT.SILVER."
 
-	para "These occurences"
-	line "are very rare to"
-	cont "see."
+	para "Such sightings"
+	line "are very rare."
 
 	para "<PLAYER>, I will"
 	line "leave it for you"
@@ -446,7 +429,47 @@ UnkiSecretTalk:
 	line "an empty region,"
 	cont "idiot."
 	done
+
+UnkiSecretAltTalk:
+    text "..."
+	line "SLOWPOKETAIL..."
 	
+	para "How... How did"
+	line "you know?"
+	
+	para "This was my"
+	line "favorite food."
+
+	para "And... You're"
+	line "giving it to"
+	cont "me?"
+	
+	para "..."
+	
+	para "I see..."
+	
+	para "<PLAYER>."
+	line "Through this"
+	cont "offering, I can"
+	cont "now see that you"
+	cont "are worthy."
+	
+	para "I think you would"
+	line "make a good"
+	cont "follower."
+	
+	para "But... For you"
+	line "to become a"
+	cont "true follower..."
+	
+	para "Well... Maybe"
+	line "it's best that"
+	cont "I show you."
+
+	para "Come with me,"
+	line "<PLAYER>..."
+	done
+
 OaksLab_MapEvents:
 	db 0, 0 ; filler
 

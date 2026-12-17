@@ -266,6 +266,13 @@ SaveGameData:
 	call CloseSRAM
 	ret
 
+SilentSaveGame::
+; Save the game without text or sound.
+	call PauseGameLogic
+	call SaveGameData
+	call ResumeGameLogic
+	ret
+
 UpdateStackTop:
 ; sStackTop appears to be unused.
 ; It could have been used to debug stack overflow during saving.

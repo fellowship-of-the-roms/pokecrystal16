@@ -627,9 +627,9 @@ DragonShrineUnownKingRetortText:
 
 	para "But can you leave"
 	line "<PLAYER> out of"
-	cont "this."
+	cont "this?"
 
-	para "Yes. They may"
+	para "Sure. They may"
 	line "have awakened me"
 	cont "in another time."
 

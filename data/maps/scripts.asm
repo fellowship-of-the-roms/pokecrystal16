@@ -137,7 +137,6 @@ INCLUDE "maps/VictoryRoad.asm"
 INCLUDE "maps/RuinsOfAlphUnownKingChamber.asm"
 INCLUDE "maps/RuinsOfAlphUnownKingWordRoom1.asm"
 INCLUDE "maps/RuinsOfAlphUnownKingWordRoom2.asm"
-INCLUDE "maps/Sanctuary.asm"
 INCLUDE "maps/OlivinePort.asm"
 INCLUDE "maps/VermilionPort.asm"
 INCLUDE "maps/FastShip1F.asm"
@@ -148,8 +147,6 @@ INCLUDE "maps/FastShipB1F.asm"
 INCLUDE "maps/OlivinePortPassage.asm"
 INCLUDE "maps/VermilionPortPassage.asm"
 INCLUDE "maps/MountMoonSquare.asm"
-INCLUDE "maps/MountMoonGiftShop.asm"
-INCLUDE "maps/TinTowerRoof.asm"
 
 
 SECTION "Map Scripts 9", ROMX
@@ -253,6 +250,7 @@ INCLUDE "maps/BrunosRoom.asm"
 INCLUDE "maps/KarensRoom.asm"
 INCLUDE "maps/LancesRoom.asm"
 INCLUDE "maps/HallOfFame.asm"
+INCLUDE "maps/Sanctuary.asm"
 
 
 SECTION "Map Scripts 14", ROMX
@@ -398,7 +396,6 @@ INCLUDE "maps/Route43Gate.asm"
 INCLUDE "maps/RedsHouse1F.asm"
 INCLUDE "maps/RedsHouse2F.asm"
 INCLUDE "maps/BluesHouse.asm"
-INCLUDE "maps/OaksLab.asm"
 
 
 SECTION "Map Scripts 20", ROMX
@@ -462,6 +459,7 @@ INCLUDE "maps/SeafoamGym.asm"
 
 SECTION "Map Scripts 24", ROMX
 
+INCLUDE "maps/OaksLab.asm"
 INCLUDE "maps/Route33.asm"
 INCLUDE "maps/Route2.asm"
 INCLUDE "maps/Route1.asm"
@@ -484,6 +482,8 @@ INCLUDE "maps/Route10South.asm"
 INCLUDE "maps/Route23.asm"
 INCLUDE "maps/SilverCavePokecenter1F.asm"
 INCLUDE "maps/Route28SteelWingHouse.asm"
+INCLUDE "maps/MountMoonGiftShop.asm"
+INCLUDE "maps/TinTowerRoof.asm"
 
 
 SECTION "Map Scripts 25", ROMX

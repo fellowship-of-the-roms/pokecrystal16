@@ -49,7 +49,7 @@ CeruleanCaveMewtwoText:
 	done
 
 CeruleanCaveMewtwoFledText:
-	text "Mewtwo fled to"
+	text "Mewtwo fled"
 	line "somewhere..."
 	done
 

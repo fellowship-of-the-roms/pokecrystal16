@@ -836,3 +836,28 @@ FlashBloodRedSlow:
 	rrca
 	and $1f
 	ret
+
+VanillaModeCredits:
+; Show the credits, then wipe the save and reset.
+	farcall RedCredits
+	for x, NUM_SRAM_BANKS
+	ld a, x
+	call .ClearBank
+endr
+	ld a, BANK(sVanillaModeFlag)
+	call OpenSRAM
+	ld a, VANILLA_MODE_MAGIC_1
+	ld [sVanillaModeFlag], a
+	ld a, VANILLA_MODE_MAGIC_2
+	ld [sVanillaModeFlag + 1], a
+	call CloseSRAM
+	jp Reset
+
+.ClearBank:
+	call OpenSRAM
+	ld hl, STARTOF(SRAM)
+	ld bc, SIZEOF(SRAM)
+	xor a
+	call ByteFill
+	call CloseSRAM
+	ret

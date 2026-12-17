@@ -208,3 +208,5 @@ SpecialsPointers::
 	add_special BattleTowerTrimParty
 	add_special BattleTowerRestoreParty
 	add_special UnusedDummySpecial ; unused
+	add_special SilentSaveGame
+	add_special VanillaModeCredits

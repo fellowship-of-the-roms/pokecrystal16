@@ -1623,6 +1623,11 @@ RuinsOfAlphResearchCenterUnownKingVolume1Text::
 	cont "cherished him"
 	cont "every day."
 
+	para "They would even"
+	line "give up their"
+	cont "bodies to serve"
+	cont "him for eternity."
+
 	para "So at least he"
 	line "had his own"
 	cont "followers..."
@@ -1730,7 +1735,7 @@ RuinsOfAlphResearchCenterUnownKingVolume3Text::
 	line "seen again for"
 	cont "many, many years."
 
-	para "All while the"
+	para "While the"
 	line "world moved on"
 	cont "without him."
 
@@ -1800,6 +1805,17 @@ _CreditsText::
 	cont "(Composed by"
 	cont "Corn Yumi)"
 
+	para "'Battle! Ho-Oh'"
+	line "and 'Battle!"
+	cont "Lugia' from"
+	cont "Pokémon HG/SS,"
+	cont "demixed by Pigu"
+
+	para "'Battle! (Battle"
+	line "Tower)' from"
+	cont "Pokémon SWSH,"
+	cont "demixed by BGVC"
+
 	para "Special Thanks:"
 
 	para "nehochupechatat"
@@ -1829,17 +1845,6 @@ _CreditsText::
 	cont "the people who"
 	cont "supported me up"
 	cont "until now."
-
-	para "Despite my lack"
-	line "of ASM coding"
-	cont "knowledge, I am"
-	cont "very happy about"
-	cont "how this passion"
-	cont "project of mine"
-	cont "came out."
-
-	para "Thank you, all"
-	line "of you."
 
 	para "It means a lot"
 	line "to me."

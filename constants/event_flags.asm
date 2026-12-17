@@ -1507,7 +1507,10 @@
 	const EVENT_BEAT_SAGE_ELDER
 	const EVENT_SAGE_ELDER_BATTLE
 	const EVENT_BEAT_RED
-; Unused: next 20 events
+	const EVENT_FOUGHT_UNKI
+	const EVENT_UNKI_RITUAL
+	const EVENT_ROCKBYWATER_HIDDEN
+; Unused: next 17 events
 
 	const_next 2048
 DEF NUM_EVENTS EQU const_value ; 800

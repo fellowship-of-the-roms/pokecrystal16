@@ -253,6 +253,7 @@ ChikoritaPokeBallScript:
 	sjump ElmDirectionsScript
 
 ElmsLabUnownKingPokeBallScript:
+	special FadeInFromWhite
 	turnobject ELMSLAB_ELM, DOWN
 	reanchormap
 	pokepic UNOWNKING
@@ -270,6 +271,7 @@ ElmsLabUnownKingPokeBallScript:
 	disappear ELMSLAB_UNOWNKING_POKE_BALL
 	setevent EVENT_UNOWNKING_ELMS_LAB_POKEBALL_HIDDEN
 	closetext
+	reloadmapmusic
 	applymovement PLAYER, AfterTotodileMovement
 	sjump ElmDirectionsScript
 

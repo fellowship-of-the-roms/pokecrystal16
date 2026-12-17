@@ -15,11 +15,11 @@ _RuinsOfAlphResearchCenterFossilsIntroText::
 	line "capable of"
 	cont "reviving fossils!"
 
-	para "I've ordered this"
-	line "from someone who"
-	cont "used to work at"
-	cont "Cinnabar Lab in"
-	cont "the past."
+	para "I ordered this"
+	line "machine from"
+	cont "someone who used"
+	cont "to work at"
+	cont "Cinnabar Lab."
 
 	para "If you have a"
 	line "fossil, you can"
@@ -100,8 +100,7 @@ _RuinsOfAlphResearchCenterRevivedOmanyteText::
 	line "is complete!"
 
 	para "This fossil is"
-	line "of the #MON"
-	cont "OMANYTE."
+	line "an OMANYTE."
 
 	para "Here you go!"
 	done
@@ -111,8 +110,7 @@ _RuinsOfAlphResearchCenterRevivedKabutoText::
 	line "is complete!"
 
 	para "This fossil is"
-	line "of the #MON"
-	cont "KABUTO."
+	line "a KABUTO."
 
 	para "Here you go!"
 	done
@@ -122,8 +120,7 @@ _RuinsOfAlphResearchCenterRevivedAerodactylText::
 	line "is complete!"
 
 	para "This fossil is"
-	line "of the #MON"
-	cont "AERODACTYL."
+	line "an AERODACTYL."
 
 	para "Here you go!"
 	done

@@ -70,4 +70,5 @@ TrainerPicPointers::
 	dba OfficerPic
 	dba GruntfPic
 	dba MysticalmanPic
+	dba ShadowFigurePic
 	assert_table_length NUM_TRAINER_CLASSES

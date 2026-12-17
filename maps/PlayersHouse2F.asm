@@ -160,8 +160,9 @@ BedtimeScript:
     applymovement PLAYER, HideObjectMovement
 	pause 30
 	clearflag ENGINE_UNOWNKING_TRIGGER
+	setevent EVENT_UNKI_RITUAL
 	playsound SFX_WARP_FROM
-	pause 30
+	waitsfx
 	warp SANCTUARY, 13, 48
 	end
 
@@ -264,7 +265,7 @@ PlayersPCTurnOnAltText:
 
 
 HasMonBehindMonitor:
-    text "There seems to be"
+    text "There seem to be"
     line "two POKE BALLS"
     cont "hiding behind the"
     cont "monitor."

@@ -5,12 +5,14 @@ Music_RuinsOfAlphInteriorSlow:
 	channel 3, Music_RuinsOfAlphInteriorSlow_Ch3
 
 Music_RuinsOfAlphInteriorSlow_Ch1:
-	tempo 224
 	volume 7, 7
 	duty_cycle 0
 	stereo_panning TRUE, FALSE
 	note_type 12, 4, 4
-	rest 1
+	octave 2
+	tempo 448
+	note A#, 1
+	octave 8
 	sound_jump Music_RuinsOfAlphInteriorSlow_branch_ebdc3
 
 Music_RuinsOfAlphInteriorSlow_branch_ebdc3:

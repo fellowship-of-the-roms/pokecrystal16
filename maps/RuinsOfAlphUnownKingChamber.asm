@@ -75,7 +75,13 @@ RuinsOfAlphUnownKingChamberPuzzle:
 	checkevent EVENT_PUZZLEREADY
 	iftrue .PuzzleReady
 	opentext
+	checkevent EVENT_VANILLA_MODE
+	iftrue .VanillaAltText
 	writetext RuinsOfAlphUnownKingChamberMissingTilesAltText
+	sjump .TileAltTextContinue
+.VanillaAltText
+	writetext RuinsOfAlphUnownKingChamberMissingTilesVanillaAltText
+.TileAltTextContinue
 	waitbutton
 	closetext
 	setevent EVENT_PUZZLEREADY
@@ -257,6 +263,20 @@ RuinsOfAlphUnownKingChamberMissingTilesAltText:
 	line "can be solved."
 	done
 
+RuinsOfAlphUnownKingChamberMissingTilesVanillaAltText:
+	text "It's a tile puzzle."
+
+	para "There seem to be"
+	line "two missing tiles…"
+
+	para "You place the"
+	line "tiles on the"
+	cont "puzzle."
+
+	para "Now the puzzle"
+	line "can be solved."
+	done
+
 BrokenSealText:
 	text "The seal has been"
 	line "broken."
@@ -274,7 +294,8 @@ PanelText:
 	line "the Unown King to"
 	cont "awaken."
 
-	para "And with it?"
+	para "And with it"
+	line "comes..."
 	done
 
 FinalPanelSilentText:
