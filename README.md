@@ -58,7 +58,7 @@ If there is something in the main content that needs fixing, DM me on Discord (U
 - In this update, AI helped only with code optimization, bug fixes, and complex engine edits.
 - I reviewed, changed, and playtested all AI-assisted code by hand.
 - I still write all surface-level code and make all creative assets (graphics, music, story, and mapping) by hand.
-- I don't consider the update to be vibecoded. I planned and directed every change, and also tested those changes.
+- I don't consider the update to be vibecoded. I planned and directed every change, and also tested  changes.
 
 ## Developer's Comments
 
