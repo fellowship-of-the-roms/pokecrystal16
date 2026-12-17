@@ -1,6 +1,7 @@
 # Pokémon Crystal - Curse of the Unown King (GSC Recreation) (Oxygen's Take)
 
-<img width="512" height="512" alt="Untitled180_20260322205257" src="https://github.com/user-attachments/assets/b84379e4-9403-4ad2-9264-17e84296d495" />
+<img width="3000" height="3000" alt="image" src="https://github.com/user-attachments/assets/84afc7a1-947a-437b-addb-70438aac9a18" />
+
 
 > I picked up the package, wondering what was inside. When I opened it, I found a copy of Pokémon Crystal next to an small envelope inside. It contained a note asking me to follow a set of instructions. “Well, they did give it to me as a gift, so this is the least I could do for them” I thought to myself as I inserted the cartridge into my old GameBoy Advance SP, and booted it up…
 
@@ -51,7 +52,7 @@ If there is something in the main content that needs fixing, DM me on Discord (U
 - In this update, AI helped only with code optimization, bug fixes, and complex engine edits.
 - I reviewed, changed, and playtested all AI-assisted code by hand.
 - I still write all surface-level code and make all creative assets (graphics, music, story, and mapping) by hand.
-- I don't consider the update to be vibecoded. I planned and directed every change, and also tested  changes.
+- I don't consider the update to be vibecoded. I planned and directed every change, and also tested those changes.
 
 ## Developer's Comments
 
