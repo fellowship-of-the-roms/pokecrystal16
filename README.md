@@ -21,20 +21,13 @@ The base game itself is left as is, with the new content put on top of it. So yo
 - An unlockable Vanilla+ Mode: It plays like normal Crystal instead of the hacked save, but there are some things that have changed.
 
 - New legendary encounters and events so you can complete the Pokédex without trading: 
-
-* Mewtwo in a truncated Cerulean Cave (after you beat Red).
-
-* Mew at Vermilion Port. Can you find them?
-
-* The Legendary Bird Trio as static encounters.
-
-* The restored GS Ball event for Celebi.
-
-* All wild Pokemon unavailable in Crystal have been distributed elsewhere. Would put a list here, but my memory is kinda shit.
-
-* Fossil restoration backported from RBY, now in the Ruins of Alph.
-
-* All rare Pokemon, starters, and baby Pokemon have been redistributed around so they are easier to get.
+(Mewtwo in a truncated Cerulean Cave (after you beat Red).),
+(Mew at Vermilion Port. Can you find them?),
+(The Legendary Bird Trio as static encounters.),
+(The restored GS Ball event for Celebi.),
+(All wild Pokemon unavailable in Crystal have been distributed elsewhere. Would put a list here, but my memory is kinda shit.),
+(Fossil restoration backported from RBY, now in the Ruins of Alph.),
+(All rare Pokemon, starters, and baby Pokemon have been redistributed around so they are easier to get.),
 
 - Adjusted trainer teams, and level curve across between the mid-game to the Kanto post-game for a smoother Vanilla+ Mode experience.
 
@@ -63,9 +56,11 @@ If there is something in the main content that needs fixing, DM me on Discord (U
 ## Developer's Comments
 
 Original comments:
+
 While I'm very happy at how this passion project of mine came out, I will admit that some of the advanced code edits are not the most optimized. While it's not my first time making a Gen 2 ROM Hack, it is my first time making one with many complex edits that have befuddled me whenever I tried it without help.
 That doesn't mean I'm not proud of what I made. Quite the opposite, actually. The fact I was able to stay motivated to work on this for one whole month is something that I'm very proud of, even more knowing that the final product came out decently nice despite my skill.
 There are definitely improvements to be made. But as it is, I feel great to finally be able to share this project to everyone and my appreciation for my absolute favorite Pokémon creepypasta of all time.
+
 --------------------------------------------------------------------------------------------------------------------
 
 Sooo yeahh, ever since I started working on the update, the custom engine code edits are now optimized as much as they can be, and so is the new content. But again, as I said in the disclosure, I did get assistance from AI. Honestly, ever since I started using it for code review, I saw how amazing it was at helping with more complex and ambitious engine hooks and edits. Of course, it's not 100% perfect, so I am always there to test the code and supervise anything to ensure that nothing gets broken beyond repair.
